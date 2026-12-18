@@ -17,6 +17,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v2.2.1 | [`v2.2.1`](https://github.com/chainguard-actions/techpivot-terraform-module-releaser/tree/v2.2.1) | [`b5df513`](https://github.com/techpivot/terraform-module-releaser/commit/b5df513373777916d19dd842bf0b2b7461e7cf8f) | [`HARDENING.md`](https://github.com/chainguard-actions/techpivot-terraform-module-releaser/blob/v2.2.1/HARDENING.md) |
 | v2.3.0 | [`v2.3.0`](https://github.com/chainguard-actions/techpivot-terraform-module-releaser/tree/v2.3.0) | [`c3c0430`](https://github.com/techpivot/terraform-module-releaser/commit/c3c04301e964aa17e00cdae4f1e09ba98ac46ba4) | [`HARDENING.md`](https://github.com/chainguard-actions/techpivot-terraform-module-releaser/blob/v2.3.0/HARDENING.md) |
 | v2.3.1 | [`v2.3.1`](https://github.com/chainguard-actions/techpivot-terraform-module-releaser/tree/v2.3.1) | [`c23a8dc`](https://github.com/techpivot/terraform-module-releaser/commit/c23a8dc9664cb802aa74a9759c575fcdaeed974e) | [`HARDENING.md`](https://github.com/chainguard-actions/techpivot-terraform-module-releaser/blob/v2.3.1/HARDENING.md) |
+| v2.4.0 | [`v2.4.0`](https://github.com/chainguard-actions/techpivot-terraform-module-releaser/tree/v2.4.0) | [`4dc14c7`](https://github.com/techpivot/terraform-module-releaser/commit/4dc14c78e8c187bb35678b318c06d1fe7c42ce66) | [`HARDENING.md`](https://github.com/chainguard-actions/techpivot-terraform-module-releaser/blob/v2.4.0/HARDENING.md) |
 
 ## Privacy
 
