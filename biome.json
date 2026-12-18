@@ -1,0 +1,70 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "assist": {
+    "enabled": false
+  },
+  "files": {
+    "includes": [
+      "*.md",
+      "*.ts",
+      "*.json",
+      "**/*.yml",
+      "__mocks__/**/*.ts",
+      "__tests__/**/*.ts",
+      ".claude/**/*.md",
+      ".devcontainer/*.json",
+      ".github/**/*.md",
+      "docs/**/*.md",
+      "src/**/*.ts",
+      "scripts/**/*"
+    ]
+  },
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "lineWidth": 120,
+    "lineEnding": "lf",
+    "indentWidth": 2
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended",
+      "correctness": {
+        "noUnusedImports": "warn"
+      }
+    }
+  },
+  "javascript": {
+    "formatter": {
+      "enabled": true,
+      "trailingCommas": "all",
+      "semicolons": "always",
+      "quoteStyle": "single"
+    }
+  },
+  "json": {
+    "formatter": {
+      "enabled": true
+    }
+  },
+  "markdown": {
+    "parser": {
+      "frontmatter": true
+    },
+    "formatter": {
+      "enabled": true,
+      "proseWrap": "always"
+    }
+  },
+  "yaml": {
+    "formatter": {
+      "enabled": true
+    }
+  }
+}
